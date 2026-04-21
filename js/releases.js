@@ -378,6 +378,15 @@ export function renderReleaseSpotlight(container, release, isLatest = true) {
   `;
 }
 
+function getPreferredDownloadAsset(release) {
+  if (!release?.assets?.length) return null;
+  return (
+    release.assets.find((asset) => asset.kind.key === "universal") ??
+    release.assets[0] ??
+    null
+  );
+}
+
 export function renderReleaseArchive(container, releases) {
   if (!releases.length) {
     renderFailure(container);
@@ -486,10 +495,23 @@ export function renderVersionPage(root, release, releases) {
 
 export async function hydrateHomePage() {
   const container = document.getElementById("home-release-spotlight");
+  const heroDownload = document.getElementById("hero-download-latest");
   if (!container) return;
   try {
     const releases = await fetchReleases();
-    renderReleaseSpotlight(container, releases[0], true);
+    const latestRelease = releases[0];
+    renderReleaseSpotlight(container, latestRelease, true);
+
+    if (heroDownload && latestRelease) {
+      const preferredAsset = getPreferredDownloadAsset(latestRelease);
+      heroDownload.href =
+        preferredAsset?.url ??
+        `version.html?tag=${encodeURIComponent(latestRelease.tag)}`;
+      if (preferredAsset) {
+        heroDownload.setAttribute("target", "_blank");
+        heroDownload.setAttribute("rel", "noreferrer");
+      }
+    }
   } catch {
     renderFailure(container);
   }

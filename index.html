@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEDGER - Offline Personal Finance for Android</title>
+    <meta
+      name="description"
+      content="LEDGER is a privacy-first Android finance tracker built for offline use, fast logging, secure local storage, and direct APK downloads."
+    />
+    <link rel="icon" type="image/png" href="assets/branding/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body data-page="home">
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <img src="assets/branding/icon.png" alt="LEDGER icon" />
+          <span>LEDGER</span>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="about.html">About</a>
+          <a href="usage.html">Usage</a>
+          <a href="versions.html">Versions</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">Android release hub</span>
+            <h1>Track money locally. Download directly. Stay in control.</h1>
+            <p class="hero-text">
+              LEDGER is a local-first Android finance app designed for fast expense
+              capture, private on-device records, offline access, and export-ready
+              history without cloud dependency.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#latest-release">Download latest</a>
+              <a class="button button-secondary" href="usage.html">See how it works</a>
+            </div>
+            <ul class="hero-points">
+              <li>Offline by default</li>
+              <li>Biometric-protected access</li>
+              <li>Direct GitHub release distribution</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="orb orb-gold"></div>
+            <div class="orb orb-blue"></div>
+            <div class="phone-stack">
+              <figure class="phone-card featured">
+                <img
+                  src="assets/screenshots/dashboard.png"
+                  alt="LEDGER dashboard screenshot"
+                />
+              </figure>
+              <figure class="phone-card offset">
+                <img
+                  src="assets/screenshots/analytics.png"
+                  alt="LEDGER analytics screenshot"
+                />
+              </figure>
+              <figure class="phone-card narrow">
+                <img
+                  src="assets/screenshots/history.png"
+                  alt="LEDGER history screenshot"
+                />
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel release-panel" id="latest-release">
+          <div class="section-heading">
+            <span class="eyebrow">Current build</span>
+            <h2>Latest release</h2>
+            <p>
+              This section updates from GitHub Releases automatically, including the
+              newest APK assets and release notes.
+            </p>
+          </div>
+          <div id="home-release-spotlight" class="release-spotlight loading-card">
+            Loading latest release...
+          </div>
+        </section>
+
+        <section class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-index">01</span>
+            <h3>Local-first storage</h3>
+            <p>
+              Keep your financial records on device with a product flow designed for
+              personal control, direct exports, and minimal operational overhead.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h3>Fast daily capture</h3>
+            <p>
+              Built for repeated use: add income, expenses, savings movement, debt,
+              and recurring entries without a bloated workflow.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03</span>
+            <h3>Release-led distribution</h3>
+            <p>
+              Every site version page is sourced from GitHub Releases, so your latest
+              APK archive and historical versions stay in sync with your repo.
+            </p>
+          </article>
+        </section>
+
+        <section class="panel screenshot-band">
+          <div class="section-heading">
+            <span class="eyebrow">Product surfaces</span>
+            <h2>Designed for focused mobile workflows</h2>
+          </div>
+          <div class="shot-grid">
+            <figure class="shot-card">
+              <img src="assets/screenshots/lock-screen.png" alt="App lock screen" />
+              <figcaption>Protected entry with PIN and biometrics.</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/screenshots/add-income.png" alt="Add income screen" />
+              <figcaption>Fast capture for income records.</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img
+                src="assets/screenshots/add-expense.png"
+                alt="Add expense screen"
+              />
+              <figcaption>Quick entry for expense logging.</figcaption>
+            </figure>
+            <figure class="shot-card tall">
+              <img src="assets/screenshots/settings.png" alt="Settings screen" />
+              <figcaption>Backup, export, theme, and app controls.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="split-callout">
+          <div>
+            <span class="eyebrow">Version archive</span>
+            <h2>Latest version, older builds, one source of truth</h2>
+            <p>
+              The versions area lists the newest release, older APK packages, release
+              notes, and per-version download pages without hardcoding each update into
+              the site.
+            </p>
+          </div>
+          <div class="callout-card">
+            <p class="mono-label">GitHub powered</p>
+            <p>
+              Publish a new GitHub Release, upload the APK assets, and the site will
+              surface the latest build automatically.
+            </p>
+            <a class="button button-primary" href="versions.html">Browse all versions</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <strong>LEDGER</strong>
+          <p>Offline Android finance tracking with release-driven distribution.</p>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="usage.html">Usage</a>
+          <a href="versions.html">Versions</a>
+          <a href="https://github.com/MdSagorMunshi/Ledger" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <p class="footer-copy">Copyright <span data-year></span> LEDGER.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="js/site.js"></script>
+  </body>
+</html>

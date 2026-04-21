@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About LEDGER</title>
+    <meta
+      name="description"
+      content="Learn what LEDGER is, how it stores data, and why the product is structured around offline-first Android finance workflows."
+    />
+    <link rel="icon" type="image/png" href="assets/branding/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body data-page="about">
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <img src="assets/branding/icon.png" alt="LEDGER icon" />
+          <span>LEDGER</span>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="usage.html">Usage</a>
+          <a href="versions.html">Versions</a>
+        </nav>
+      </header>
+
+      <main class="page-stack">
+        <section class="page-hero">
+          <span class="eyebrow">About the app</span>
+          <h1>Purpose-built for private mobile finance tracking</h1>
+          <p>
+            LEDGER is structured for people who want a clear record of personal money
+            movement without relying on a remote backend, account aggregation, or a
+            heavy cloud workflow.
+          </p>
+        </section>
+
+        <section class="panel info-grid">
+          <article class="info-card">
+            <h2>What LEDGER is</h2>
+            <p>
+              A dedicated Android app for recording expenses, income, savings goals,
+              assets, liabilities, lending, borrowing, recurring items, analytics,
+              and exportable history inside a focused interface.
+            </p>
+          </article>
+          <article class="info-card">
+            <h2>What LEDGER is not</h2>
+            <p>
+              It is not a bank connector, an ad-tech product, or a subscription-first
+              SaaS dashboard. The product direction prioritizes personal control and
+              practical daily use.
+            </p>
+          </article>
+          <article class="info-card">
+            <h2>Distribution model</h2>
+            <p>
+              The website reads GitHub Releases directly, which means published APKs,
+              archived versions, and version-specific pages stay aligned with your
+              release process instead of requiring manual site rewrites.
+            </p>
+          </article>
+        </section>
+
+        <section class="panel architecture-panel">
+          <div class="section-heading">
+            <span class="eyebrow">Core principles</span>
+            <h2>Product philosophy</h2>
+          </div>
+          <div class="principles-grid">
+            <article class="principle-card">
+              <p class="mono-label">01</p>
+              <h3>Offline-first</h3>
+              <p>
+                Core usage should remain available without forcing users into an online
+                dependency chain.
+              </p>
+            </article>
+            <article class="principle-card">
+              <p class="mono-label">02</p>
+              <h3>Direct ownership</h3>
+              <p>
+                Data export, local backup, and release-controlled APK delivery keep the
+                product understandable and maintainable.
+              </p>
+            </article>
+            <article class="principle-card">
+              <p class="mono-label">03</p>
+              <h3>Fast interaction</h3>
+              <p>
+                The interface is optimized around repeated daily tasks rather than
+                oversized setup flows.
+              </p>
+            </article>
+            <article class="principle-card">
+              <p class="mono-label">04</p>
+              <h3>Visible release history</h3>
+              <p>
+                Users can review the current build, older versions, and associated
+                release notes before installation.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel media-split">
+          <div class="media-copy">
+            <span class="eyebrow">Inside the app</span>
+            <h2>Clear screens for real financial routines</h2>
+            <p>
+              Dashboard, analytics, history, and settings are separated into purpose-led
+              views so users can move from entry to review without UI clutter.
+            </p>
+            <ul class="bullet-list">
+              <li>Lock screen and biometric-aware access flow</li>
+              <li>Dedicated entry forms for income and expense capture</li>
+              <li>History review, finance summary, and analytics surfaces</li>
+              <li>Settings area for backups, export, theme, and app details</li>
+            </ul>
+          </div>
+          <div class="media-wall">
+            <figure class="shot-card">
+              <img src="assets/screenshots/dashboard.png" alt="Dashboard screenshot" />
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/screenshots/finance.png" alt="Finance screenshot" />
+            </figure>
+            <figure class="shot-card tall">
+              <img src="assets/screenshots/about.png" alt="App about screen screenshot" />
+            </figure>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <strong>LEDGER</strong>
+          <p>Offline Android finance tracking with release-driven distribution.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="usage.html">Usage</a>
+          <a href="versions.html">Versions</a>
+          <a href="https://github.com/MdSagorMunshi/Ledger" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <p class="footer-copy">Copyright <span data-year></span> LEDGER.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="js/site.js"></script>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEDGER Versions</title>
+    <meta
+      name="description"
+      content="Browse the latest LEDGER Android release, older APK versions, release notes, and direct download assets."
+    />
+    <link rel="icon" type="image/png" href="assets/branding/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body data-page="versions">
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <img src="assets/branding/icon.png" alt="LEDGER icon" />
+          <span>LEDGER</span>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="usage.html">Usage</a>
+          <a href="versions.html" aria-current="page">Versions</a>
+        </nav>
+      </header>
+
+      <main class="page-stack">
+        <section class="page-hero">
+          <span class="eyebrow">Release archive</span>
+          <h1>Every published version in one place</h1>
+          <p>
+            This page is populated from GitHub Releases. The latest build is highlighted
+            automatically, while older versions remain available through the archive.
+          </p>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <span class="eyebrow">Latest release</span>
+            <h2>Current recommended download</h2>
+          </div>
+          <div id="versions-latest" class="release-spotlight loading-card">
+            Loading release data...
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <span class="eyebrow">Archive</span>
+            <h2>Older versions</h2>
+            <p>
+              Open any release to view release notes, APK assets, and version-specific
+              download details.
+            </p>
+          </div>
+          <div id="versions-archive" class="release-archive loading-card">
+            Loading release archive...
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <strong>LEDGER</strong>
+          <p>Offline Android finance tracking with release-driven distribution.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="usage.html">Usage</a>
+          <a href="https://github.com/MdSagorMunshi/Ledger" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <p class="footer-copy">Copyright <span data-year></span> LEDGER.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="js/site.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEDGER Release</title>
+    <meta
+      name="description"
+      content="View a single LEDGER release page with APK assets, release notes, and version metadata."
+    />
+    <link rel="icon" type="image/png" href="assets/branding/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body data-page="version">
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <img src="assets/branding/icon.png" alt="LEDGER icon" />
+          <span>LEDGER</span>
+        </a>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="usage.html">Usage</a>
+          <a href="versions.html">Versions</a>
+        </nav>
+      </header>
+
+      <main class="page-stack">
+        <section id="version-page-root" class="version-page loading-card">
+          Loading release page...
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <strong>LEDGER</strong>
+          <p>Offline Android finance tracking with release-driven distribution.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="usage.html">Usage</a>
+          <a href="versions.html">Versions</a>
+        </div>
+        <p class="footer-copy">Copyright <span data-year></span> LEDGER.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="js/site.js"></script>
+  </body>
+</html>
